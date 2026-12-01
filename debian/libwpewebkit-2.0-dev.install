@@ -1,0 +1,5 @@
+usr/include/wpe-webkit-2.0/*
+usr/lib/*/lib*.so
+usr/lib/*/pkgconfig/wpe-webkit-2.0.pc
+usr/lib/*/pkgconfig/wpe-web-process-extension-2.0.pc
+usr/lib/*/pkgconfig/wpe-platform*.pc
